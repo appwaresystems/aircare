@@ -1,10 +1,10 @@
 # AirCare
 
-Next.js App Router, React, JavaScript, Tailwind CSS 4, Nodemailer. Без TypeScript, ESLint, базы данных, корзины и оплаты.
+Next.js App Router, React, JavaScript, Tailwind CSS 3.4, Nodemailer. Без TypeScript, ESLint, базы данных, корзины и оплаты.
 
 ## Запуск
 
-Требуется **Node.js 24 LTS или новее**. Версия закреплена в `.nvmrc`; команды установки, разработки, сборки и запуска проверяют версию Node.js. Минимум Next.js 20.9 недостаточен для текущего дерева зависимостей Tailwind: оно загружает ESM через `require()`.
+Требуется **Node.js 20.0 или новее**. `.nvmrc` указывает Node.js 20. Используются закреплённые версии Next.js 15.5.29, React 19.1.10 и Tailwind CSS 3.4.19; устанавливайте зависимости через `npm ci`.
 
 ```sh
 npm ci
@@ -34,11 +34,9 @@ POST `/api/contact`: `name`, `phone`, `selection` (ID или пустая стр
 
 Переключить все языки и обновить страницу; отфильтровать каталог; открыть модель, закрыть Escape; сделать предзаказ и проверить выбранную модель; переключить язык; проверить форму с неправильным телефоном и ошибкой сети; с рабочим SMTP отправить собственную тестовую заявку и проверить почтовый ящик. Проверить мобильный экран и клавиатурную навигацию.
 
-## Windows: ошибка require() of ES Module magic-string
+## Windows: обновление с предыдущей версии
 
-Установите Node.js 24 LTS с https://nodejs.org/ (или `nvm install 24` и `nvm use 24`, если установлен nvm-windows). Закройте и заново откройте терминал, а при необходимости VS Code. Проверьте `node -v`: должно быть `v24.x.x` или новее. Команда `where.exe node` поможет обнаружить старую копию Node.js в PATH.
-
-Остановите dev-сервер (`Ctrl+C`), получите обновлённый проект и выполните в PowerShell из папки проекта:
+Обновление Node.js до 24 не требуется. Остановите dev-сервер (`Ctrl+C`), скачайте свежий ZIP репозитория или выполните `git pull --ff-only`, если проект клонирован через Git. В PowerShell из папки проекта:
 
 ```powershell
 node -v
@@ -47,6 +45,6 @@ npm ci
 npm run dev
 ```
 
-`npm ci` самостоятельно пересоздаёт `node_modules` по `package-lock.json`. Сохраните `.env.local`. Если проект скачан ZIP-архивом, загрузите новый архив из GitHub; если клонирован через Git, используйте `git pull --ff-only`.
+`npm ci` самостоятельно пересоздаёт `node_modules` по `package-lock.json`. Сохраните `.env.local`. Не переносите старую папку `node_modules` в обновлённый проект.
 
-Не редактируйте `node_modules` и не меняйте CSS для устранения этой ошибки. Сообщение Turbopack о частых изменениях файлов само по себе не является причиной HTTP 500. Если при Node.js 24 ошибка сохраняется, проверьте `NODE_OPTIONS`: флаг `--no-experimental-require-module` отключает необходимую поддержку ESM.
+Ошибка `require() of ES Module magic-string` устранена переходом с Tailwind 4 на Tailwind 3.4 и обновлением PostCSS-конфигурации. Next.js 15 запускает dev-сервер через Webpack по умолчанию. Код остаётся на JavaScript, без TypeScript и настройки ESLint.
