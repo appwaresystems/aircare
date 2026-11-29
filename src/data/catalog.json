@@ -19,7 +19,7 @@
       "en": "Contact"
     },
     "request": {
-      "ru": "Оставить заявку",
+      "ru": "Подать заявку",
       "en": "Get in touch"
     },
     "close": {
@@ -425,7 +425,7 @@
   ],
   "contacts": {
     "phone": "",
-    "email": "appwaresystemsco@gmail.com",
+    "email": "olvexasupport@gmail.com",
     "region": {
       "ru": "Москва и Подмосковье",
       "en": "Moscow & Moscow Region"
