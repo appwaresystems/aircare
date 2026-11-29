@@ -44,15 +44,15 @@
     },
     "send": {
       "ru": "Отправить заявку",
-      "en": "Send request"
+      "en": "Send my request"
     },
     "sending": {
       "ru": "Отправка…",
       "en": "Sending…"
     },
     "success": {
-      "ru": "Спасибо! Заявка отправлена. Мы свяжемся с вами.",
-      "en": "Thank you! Your request has been sent. We will contact you."
+      "ru": "Заявка отправлена. Спасибо! Свяжемся с вами, чтобы обсудить детали.",
+      "en": "Your request has been sent. Thank you! We’ll contact you to discuss the details."
     },
     "error": {
       "ru": "Не удалось отправить заявку. Попробуйте ещё раз или напишите нам на почту.",
@@ -83,20 +83,20 @@
       "en": "Moscow & Moscow Region"
     },
     "hero": {
-      "ru": "Воздух, о котором",
-      "en": "Air you don’t"
+      "ru": "Свежий воздух.",
+      "en": "Fresh air."
     },
     "heroAccent": {
-      "ru": "не нужно думать.",
-      "en": "have to think about."
+      "ru": "Спокойствие дома.",
+      "en": "Peace of mind at home."
     },
     "intro": {
-      "ru": "Установка, ремонт и забота о вашем кондиционере. Поможем с выбором техники, вернём прохладу и подготовим систему к новому сезону.",
-      "en": "Installation, repairs and care for your air conditioner. We help you choose a unit, restore your comfort and prepare your system for the next season."
+      "ru": "Кондиционер не охлаждает, шумит или требует ухода? Разберёмся с причиной, поможем с ремонтом и установкой — в Москве и Подмосковье.",
+      "en": "Not cooling, making noise or due for a service? We help diagnose the issue, repair your system or install a new one in Moscow and the Moscow Region."
     },
     "cta": {
-      "ru": "Обсудить задачу",
-      "en": "Discuss your needs"
+      "ru": "Получить консультацию",
+      "en": "Get advice"
     },
     "explore": {
       "ru": "Наши услуги",
@@ -115,16 +115,16 @@
       "en": "Comfort is in the details"
     },
     "serviceTitle": {
-      "ru": "Одна команда.\nВсе вопросы с климатом.",
-      "en": "One team.\nEvery aspect of your climate."
+      "ru": "Вашему кондиционеру —\nнужный уход.",
+      "en": "The right care\nfor your air conditioner."
     },
     "serviceIntro": {
-      "ru": "От консультации перед покупкой до обслуживания уже установленной системы. Выберите задачу — остальное обсудим вместе.",
-      "en": "From advice before you buy to looking after your existing system. Choose a service and we’ll discuss the details together."
+      "ru": "Выберите, с чем нужна помощь. Если не знаете, какая услуга подойдёт, начните с консультации — вместе определим следующий шаг.",
+      "en": "Choose what you need help with. If you’re not sure which service to request, start with a consultation and we’ll work out the next step together."
     },
     "serviceAction": {
-      "ru": "Оставить заявку",
-      "en": "Request a service"
+      "ru": "Обсудить услугу",
+      "en": "Discuss this service"
     },
     "quote": {
       "ru": "Стоимость после консультации",
@@ -135,12 +135,12 @@
       "en": "Our approach"
     },
     "approachTitle": {
-      "ru": "Сначала разбираемся.\nПотом предлагаем решение.",
-      "en": "Understand first.\nThen find the right solution."
+      "ru": "Понятные решения.\nКомфортный результат.",
+      "en": "Clear advice.\nComfort you can feel."
     },
     "approachText": {
-      "ru": "Кондиционер должен подходить вашему пространству и образу жизни. Обсуждаем задачу, объясняем варианты и согласовываем объём работ до начала.",
-      "en": "Your air conditioner should suit your space and lifestyle. We discuss your needs, explain the options and agree on the scope before starting."
+      "ru": "Не предлагаем замену, пока не разобрались в проблеме. Уточняем, как работает система, объясняем варианты и согласовываем работы и стоимость заранее.",
+      "en": "We understand the problem before recommending a replacement. We ask how your system is performing, explain the options and agree on the work and price in advance."
     },
     "benefit1": {
       "ru": "Помощь с выбором",
@@ -195,12 +195,12 @@
       "en": "Good to know"
     },
     "formTitle": {
-      "ru": "Расскажите,\nчем мы можем помочь.",
-      "en": "Tell us\nhow we can help."
+      "ru": "Начнём с вашей задачи.",
+      "en": "Let’s start with what you need."
     },
     "formIntro": {
-      "ru": "Не охлаждает, пора почистить или нужна новая система? Оставьте заявку — обсудим вашу задачу.",
-      "en": "Not cooling, time for a clean, or planning a new system? Send us a request and we’ll discuss what you need."
+      "ru": "Расскажите, что происходит с кондиционером, или какую систему хотите установить. Оставьте номер — свяжемся, уточним детали и предложим решение.",
+      "en": "Tell us what’s happening with your air conditioner or what you’d like to install. Leave your number and we’ll contact you to discuss the details and a suitable solution."
     },
     "selection": {
       "ru": "Какая услуга нужна?",
@@ -256,8 +256,8 @@
         "en": "Advice & help choosing equipment"
       },
       "description": {
-        "ru": "Поможем подобрать кондиционер под площадь, бюджет и ваши пожелания. Специалист объяснит различия моделей и подскажет, что учесть при покупке.",
-        "en": "We help you choose an air conditioner for your room, budget and preferences. A specialist explains model differences and what to check before buying."
+        "ru": "Поможем выбрать кондиционер без лишних сомнений: разберёмся с площадью, мощностью, уровнем шума и вашим бюджетом. Покупку вы совершаете самостоятельно.",
+        "en": "Choose a unit with confidence. We discuss room size, capacity, noise levels and your budget. You purchase the equipment separately."
       }
     },
     {
@@ -268,8 +268,8 @@
         "en": "Air conditioner installation"
       },
       "description": {
-        "ru": "Обсудим расположение блоков и трассы, выполним монтаж, подключение и проверку работы системы.",
-        "en": "We plan unit placement and pipework, then install, connect and test the system."
+        "ru": "Подберём место для блоков, обсудим прокладку трассы и установим систему. После подключения проверим работу и покажем, как ей пользоваться.",
+        "en": "We plan unit placement and pipework, install the system, test it and show you how to use it."
       }
     },
     {
@@ -280,8 +280,8 @@
         "en": "Diagnostics & repairs"
       },
       "description": {
-        "ru": "Не охлаждает, шумит или протекает? Найдём причину неисправности и предложим подходящий способ ремонта.",
-        "en": "Not cooling, making noise or leaking? We identify the fault and recommend a suitable repair."
+        "ru": "Тёплый воздух вместо прохлады, протечки или посторонний шум — повод для диагностики. Найдём причину и согласуем ремонт до начала работ.",
+        "en": "Warm air instead of cooling, leaks or unusual noise call for diagnostics. We identify the cause and agree on the repair before work begins."
       }
     },
     {
@@ -292,8 +292,8 @@
         "en": "Cleaning & maintenance"
       },
       "description": {
-        "ru": "Очистим фильтры и теплообменники, проверим дренаж и подготовим кондиционер к сезону.",
-        "en": "We clean filters and heat exchangers, check drainage and prepare your air conditioner for the season."
+        "ru": "Вернём системе необходимый уход: очистим фильтры и теплообменники, проверим отвод конденсата и подскажем, когда планировать следующее обслуживание.",
+        "en": "Give your system the care it needs. We clean filters and heat exchangers, check condensate drainage and advise when to schedule the next service."
       }
     },
     {
@@ -304,8 +304,8 @@
         "en": "Replacement & removal"
       },
       "description": {
-        "ru": "Поможем заменить старый кондиционер, обсудим демонтаж и возможность использования существующей трассы.",
-        "en": "We help replace an old air conditioner, plan its removal and assess whether existing pipework can be reused."
+        "ru": "Пора обновить технику или перенести кондиционер? Обсудим демонтаж, состояние существующей трассы и установку новой системы.",
+        "en": "Replacing your equipment or moving an air conditioner? We discuss removal, assess the existing pipework and plan the new installation."
       }
     },
     {
@@ -316,8 +316,8 @@
         "en": "Pipework during renovation"
       },
       "description": {
-        "ru": "Спланируем и проложим коммуникации до чистовой отделки, чтобы установка вписалась в интерьер.",
-        "en": "We plan and install pipework before finishing work so the system fits your interior."
+        "ru": "Позаботимся о коммуникациях до чистовой отделки. Согласуем расположение кондиционера и подготовим трассу для будущей установки.",
+        "en": "Plan your pipework before the finishing work begins. We agree on the air conditioner location and prepare the connections for installation."
       }
     }
   ],
@@ -402,5 +402,19 @@
       "ru": "Москва и Подмосковье",
       "en": "Moscow & Moscow Region"
     }
+  },
+  "email": {
+    "subject": "Новая заявка",
+    "eyebrow": "СЕРВИС КОНДИЦИОНЕРОВ · МОСКВА И ПОДМОСКОВЬЕ",
+    "title": "Новая заявка с сайта",
+    "intro": "Клиент оставил обращение. Свяжитесь с ним, чтобы уточнить задачу и согласовать дальнейшие действия.",
+    "name": "Имя",
+    "phone": "Телефон",
+    "service": "Услуга",
+    "language": "Язык клиента",
+    "comment": "Комментарий клиента",
+    "emptyComment": "Клиент не оставил комментарий.",
+    "call": "Позвонить клиенту",
+    "footer": "Письмо сформировано из формы на olvexa.ru. Для связи с клиентом используйте указанный телефон."
   }
 }

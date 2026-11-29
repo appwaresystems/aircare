@@ -1,5 +1,6 @@
 import nodemailer from 'nodemailer';
 import data from '../../../data/catalog.json';
+import emailTemplate from '../../../lib/contact-email';
 export const runtime = 'nodejs';
 export async function POST(request) {
  try {
@@ -19,7 +20,7 @@ export async function POST(request) {
   const chosen=service?service.title[language]:data.ui.choose[language];
   if(!process.env.SMTP_HOST||!process.env.SMTP_USER||!process.env.SMTP_PASS||!process.env.MAIL_TO) return Response.json({error:'configuration'}, {status:503});
   const transport=nodemailer.createTransport({host:process.env.SMTP_HOST,port:Number(process.env.SMTP_PORT||587),secure:false,requireTLS:true,auth:{user:process.env.SMTP_USER,pass:process.env.SMTP_PASS},connectionTimeout:10000,greetingTimeout:10000,socketTimeout:15000});
-  const result = await transport.sendMail({from:{name:data.brand,address:process.env.SMTP_USER},to:process.env.MAIL_TO,subject:`${data.brand}: заявка / ${language.toUpperCase()}`,text:`Имя: ${name.trim()}\nТелефон: ${phone}\nУслуга: ${chosen}\nЯзык клиента: ${language}\nКомментарий: ${comment.trim()||'—'}`});
+  const result = await transport.sendMail({from:{name:data.brand,address:process.env.SMTP_USER},to:process.env.MAIL_TO,...emailTemplate.contactEmail({brand:data.brand,name,phone,service:chosen,comment,language,labels:data.email})});
   if (!result.accepted?.length) return Response.json({error:'delivery'}, {status:502});
   return Response.json({ok:true});
  } catch { return Response.json({error:'delivery'}, {status:502}); }
