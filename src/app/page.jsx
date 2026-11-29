@@ -2,16 +2,15 @@
 import { useEffect, useRef, useState } from 'react';
 import { Wind, Wrench, Route, Sparkles, Settings, MessageCircle, RefreshCw, MapPin, Menu, X, Check, Plus, Mail } from 'lucide-react';
 import data from '../data/catalog.json';
+import ContactForm from '../components/contact-form';
 const icons = { Wrench, Route, Sparkles, Settings, MessageCircle, RefreshCw };
 
 export default function Home() {
   const [lang, setLang] = useState(data.defaultLanguage);
   const [menu, setMenu] = useState(false);
-  const [selection, setSelection] = useState('');
-  const [status, setStatus] = useState('');
-  const formRef = useRef(null);
-  const nameRef = useRef(null);
-  const submitting = useRef(false);
+  const [request, setRequest] = useState(null);
+  const dialogRef = useRef(null);
+  const openerRef = useRef(null);
   const tr = value => value[lang];
   const t = key => tr(data.ui[key]);
 
@@ -31,36 +30,25 @@ export default function Home() {
     return () => window.removeEventListener('keydown', escape);
   }, []);
 
-  function requestService(id = '') {
-    setSelection(id);
-    setStatus('');
-    formRef.current.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
-    nameRef.current.focus({ preventScroll: true });
+  useEffect(() => {
+    if (!request) return;
+    const dialog = dialogRef.current;
+    const previousOverflow = document.body.style.overflow;
+    dialog.showModal();
+    document.body.style.overflow = 'hidden';
+    return () => {
+      dialog.close();
+      document.body.style.overflow = previousOverflow;
+      openerRef.current?.focus({ preventScroll: true });
+    };
+  }, [request]);
+
+  function requestService(id, opener) {
+    openerRef.current = opener;
+    setRequest({ id });
   }
-  async function submit(event) {
-    event.preventDefault();
-    if (submitting.current) return;
-    const form = event.currentTarget;
-    const values = Object.fromEntries(new FormData(form));
-    const digits = values.phone.replace(/\D/g, '').length;
-    if (values.name.trim().length < 2 || /[\r\n]/.test(values.name) || !/^\+?[\d\s()\-]{7,25}$/.test(values.phone) || digits < 7 || digits > 15) {
-      setStatus('invalid');
-      return;
-    }
-    submitting.current = true;
-    setStatus('sending');
-    try {
-      const response = await fetch('/api/contact', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...values, language: lang }),
-      });
-      if (!response.ok) throw new Error('delivery');
-      form.reset();
-      setSelection('');
-      setStatus('success');
-    } catch { setStatus('error'); }
-    finally { submitting.current = false; }
-  }
+  function closeRequest() { setRequest(null); }
+
 
   return <>
     <a className="skip-link" href="#main">{t('skip')}</a>
@@ -98,7 +86,7 @@ export default function Home() {
         <div className="section-heading"><div><div className="eyebrow">{t('services')}</div><h2>{t('serviceTitle')}</h2></div><p>{t('serviceIntro')}</p></div>
         <div className="services-grid">{data.services.map(service => {
           const Icon = icons[service.icon];
-          return <article className="service-card" key={service.id}><Icon className="service-icon" size={28} strokeWidth={1.4} aria-hidden="true" /><h3>{tr(service.title)}</h3><p>{tr(service.description)}</p><button className="service-link" onClick={() => requestService(service.id)} aria-label={tr(service.title) + ' — ' + t('serviceAction')}>{t('serviceAction')}<Plus size={20} aria-hidden="true" /></button></article>;
+          return <article className="service-card" key={service.id}><Icon className="service-icon" size={28} strokeWidth={1.4} aria-hidden="true" /><h3>{tr(service.title)}</h3><p>{tr(service.description)}</p><button className="service-link" onClick={event => requestService(service.id, event.currentTarget)} aria-label={tr(service.title) + ' — ' + t('serviceAction')}>{t('serviceAction')}<Plus size={20} aria-hidden="true" /></button></article>;
         })}</div>
         <p className="price-note">{t('priceNote')}</p>
       </section>
@@ -106,16 +94,24 @@ export default function Home() {
       <section id="steps" className="section container"><div className="section-heading"><div><div className="eyebrow">{t('steps')}</div><h2>{t('stepsTitle')}</h2></div></div><div className="steps-grid">{data.steps.map((step, i) => <article key={i}><div className="step-line"><span /><i /></div><h3>{tr(step.title)}</h3><p>{tr(step.description)}</p></article>)}</div></section>
       <section className="container coverage"><div className="coverage-copy"><div className="eyebrow">{t('coverage')}</div><h2>{t('coverageTitle')}</h2><p>{t('coverageText')}</p><span className="coverage-note"><MapPin size={18} aria-hidden="true" />{t('coverageNote')}</span></div><div className="coverage-art" aria-hidden="true"><div className="orbit orbit-one" /><div className="orbit orbit-two" /><div className="orbit orbit-three" /><div className="location-mark"><MapPin size={38} strokeWidth={1.4} /><span>{t('region')}</span></div></div></section>
       <section className="section container faq-section"><div><div className="eyebrow">{t('faq')}</div><h2>{t('faqTitle')}</h2></div><div>{data.faq.map((item, i) => <details key={i}><summary>{tr(item.question)}<Plus size={20} aria-hidden="true" /></summary><p>{tr(item.answer)}</p></details>)}</div></section>
-      <section id="contact" ref={formRef} className="contact section"><div className="container contact-grid"><div className="contact-copy"><div className="eyebrow">{t('request')}</div><h2>{t('formTitle')}</h2><p>{t('formIntro')}</p><a className="email" href={'mailto:' + data.contacts.email}><Mail size={20} aria-hidden="true" />{data.contacts.email}</a><span className="contact-location"><MapPin size={18} aria-hidden="true" />{t('region')}</span></div>
-        <form onSubmit={submit} noValidate className="contact-form" aria-busy={status === 'sending'}>
-          <div className="form-row"><label>{t('name')} *<input name="name" ref={nameRef} autoComplete="name" required minLength={2} maxLength={80} placeholder={t('name')} disabled={status === 'sending'} /></label><label>{t('phone')} *<input name="phone" type="tel" autoComplete="tel" required maxLength={25} placeholder={t('phonePlaceholder')} disabled={status === 'sending'} /></label></div>
-          <label>{t('selection')}<select name="selection" value={selection} onChange={e => setSelection(e.target.value)} disabled={status === 'sending'}><option value="">{t('choose')}</option>{data.services.map(s => <option key={s.id} value={s.id}>{tr(s.title)}</option>)}</select></label>
-          <label>{t('comment')} <span className="muted">({t('optional')})</span><textarea name="comment" rows={4} maxLength={2000} placeholder={t('placeholder')} disabled={status === 'sending'} /></label>
-          <div className="honeypot" aria-hidden="true"><input name="website" tabIndex={-1} autoComplete="off" /></div>
-          <button className="button" type="submit" disabled={status === 'sending'}>{t(status === 'sending' ? 'sending' : 'send')}</button><p className="privacy">{t('privacy')}</p><div className={'status ' + status} role="status" aria-live="polite">{status && status !== 'sending' ? t(status) : ''}</div>
-        </form>
+      <section id="contact" className="contact section"><div className="container contact-grid"><div className="contact-copy"><div className="eyebrow">{t('request')}</div><h2>{t('formTitle')}</h2><p>{t('formIntro')}</p><a className="email" href={'mailto:' + data.contacts.email}><Mail size={20} aria-hidden="true" />{data.contacts.email}</a><span className="contact-location"><MapPin size={18} aria-hidden="true" />{t('region')}</span></div>
+        <ContactForm lang={lang} />
       </div></section>
     </main>
+    <dialog ref={dialogRef} className="request-dialog" aria-labelledby="request-title" aria-describedby="request-description"
+      onCancel={event => { event.preventDefault(); closeRequest(); }}
+      onClick={event => { if (event.target === dialogRef.current) closeRequest(); }}>
+      {request && <div className="request-dialog-inner">
+        <button className="dialog-close" type="button" onClick={closeRequest} aria-label={t('close')}><X size={22} /></button>
+        <div className="dialog-heading">
+          <div className="dialog-symbol"><MessageCircle size={27} aria-hidden="true" /></div>
+          <div className="eyebrow">{t('request')}</div>
+          <h2 id="request-title">{t('modalTitle')}</h2>
+          <p id="request-description">{t('modalIntro')}</p>
+        </div>
+        <ContactForm lang={lang} initialSelection={request.id} focusName />
+      </div>}
+    </dialog>
     <footer id="contacts"><div className="container footer-top"><div><a className="logo" href="#"><Wind aria-hidden="true" />{data.brand}</a><p>{t('footer')}</p></div><div><h3>{t('contacts')}</h3><a href={'mailto:' + data.contacts.email}>{data.contacts.email}</a>{data.contacts.phone && <a href={'tel:' + data.contacts.phone}>{data.contacts.phone}</a>}</div><div><h3>{t('region')}</h3><p>{t('contactNote')}</p></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} {data.brand}</span><span>{t('rights')}</span></div></footer>
   </>;
 }

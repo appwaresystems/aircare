@@ -245,6 +245,14 @@
     "priceNote": {
       "ru": "Стоимость зависит от состояния оборудования, сложности работ и условий доступа. Итоговую сумму согласуем до начала работ.",
       "en": "Pricing depends on equipment condition, the work required and access. The final quote is agreed before work begins."
+    },
+    "modalTitle": {
+      "ru": "Обсудим вашу задачу",
+      "en": "Let’s discuss your needs"
+    },
+    "modalIntro": {
+      "ru": "Услуга уже выбрана. Оставьте контакты и пару слов о задаче — свяжемся, чтобы уточнить детали.",
+      "en": "Your service is already selected. Leave your contact details and a brief description, and we’ll get in touch to discuss it."
     }
   },
   "services": [
@@ -356,42 +364,62 @@
   "faq": [
     {
       "question": {
-        "ru": "Можно купить кондиционер на сайте?",
-        "en": "Can I buy an air conditioner on this website?"
+        "ru": "Кондиционер плохо охлаждает — нужна заправка?",
+        "en": "My air conditioner isn’t cooling well. Does it need refrigerant?"
       },
       "answer": {
-        "ru": "Нет, сайт предназначен для заявок на услуги. Наш специалист поможет определиться с моделью и проконсультирует перед самостоятельной покупкой.",
-        "en": "No. This website accepts service requests. Our specialist can help you choose a model and advise you before you buy it separately."
+        "ru": "Не обязательно. Причиной могут быть загрязнённые фильтры, настройки, утечка хладагента или неисправность. Сначала нужна диагностика: заправка без поиска причины не всегда решает проблему.",
+        "en": "Not necessarily. Dirty filters, settings, a refrigerant leak or a fault may be responsible. Diagnostics should come first: adding refrigerant without finding the cause may not solve the problem."
       }
     },
     {
       "question": {
-        "ru": "Выезжаете в Московскую область?",
-        "en": "Do you travel outside Moscow?"
+        "ru": "Как часто нужно чистить кондиционер?",
+        "en": "How often should I clean my air conditioner?"
       },
       "answer": {
-        "ru": "Да, работаем в Москве и Подмосковье. Укажите населённый пункт: возможность, срок и стоимость выезда согласуем при обращении.",
-        "en": "Yes, we serve Moscow and the Moscow Region. Tell us your town so we can confirm visit availability, timing and travel costs."
+        "ru": "Зависит от интенсивности использования, пыли и рекомендаций производителя. Фильтры стоит проверять регулярно, а профессиональную чистку планировать с учётом состояния системы. Если появился запах, шум или снизился поток воздуха, не откладывайте проверку.",
+        "en": "It depends on usage, dust levels and the manufacturer’s guidance. Check filters regularly and schedule professional cleaning according to the system’s condition. Odours, unusual noise or reduced airflow are reasons to arrange a check."
       }
     },
     {
       "question": {
-        "ru": "Сколько будет стоить ремонт или установка?",
-        "en": "How much does a repair or installation cost?"
+        "ru": "Что подготовить к приезду мастера?",
+        "en": "How should I prepare for the technician’s visit?"
       },
       "answer": {
-        "ru": "Стоимость зависит от модели, характера задачи и доступа к оборудованию. Для ремонта может потребоваться диагностика. Объём работ и стоимость согласуем заранее.",
-        "en": "The cost depends on the model, the task and access to the equipment. Repairs may require diagnostics. We agree on the scope and cost in advance."
+        "ru": "Освободите доступ к внутреннему блоку, уберите хрупкие вещи рядом и сообщите, где расположен наружный блок. Если знаете модель или видите код ошибки, укажите их в заявке. Самостоятельно разбирать кондиционер не нужно.",
+        "en": "Clear access to the indoor unit, move fragile items nearby and tell us where the outdoor unit is located. Include the model or any error code in your request if available. You do not need to take the unit apart yourself."
       }
     },
     {
       "question": {
-        "ru": "Нужно ли знать модель кондиционера?",
-        "en": "Do I need to know the model?"
+        "ru": "Можно узнать стоимость до выезда?",
+        "en": "Can I get a price before the visit?"
       },
       "answer": {
-        "ru": "Это поможет, но не обязательно. Опишите проблему в заявке. Если потребуется, специалист попросит уточнить маркировку или подготовить фото.",
-        "en": "It helps, but it is not essential. Describe the issue in your request. If needed, the specialist will ask for the model label or a photo."
+        "ru": "По описанию задачи можно обсудить ориентир. Точная стоимость зависит от состояния оборудования, доступа и объёма работ; при неисправности может понадобиться диагностика. Условия выезда и диагностики уточним заранее, ремонт начнём после согласования.",
+        "en": "We can discuss an estimate based on your description. The final cost depends on equipment condition, access and the work needed; a fault may require diagnostics. Visit and diagnostic terms are discussed in advance, and repairs start after agreement."
+      }
+    },
+    {
+      "question": {
+        "ru": "Устанавливаете кондиционер, купленный в другом месте?",
+        "en": "Can you install an air conditioner bought elsewhere?"
+      },
+      "answer": {
+        "ru": "Да, можно обратиться только за установкой. До покупки поможем оценить мощность, место размещения и требования к монтажу. Если техника уже куплена, сообщите модель и особенности помещения.",
+        "en": "Yes, you can request installation only. Before you buy, we can advise on capacity, placement and installation requirements. If you already have the equipment, tell us the model and describe the room."
+      }
+    },
+    {
+      "question": {
+        "ru": "Когда лучше закладывать трассу при ремонте?",
+        "en": "When should pipework be installed during renovation?"
+      },
+      "answer": {
+        "ru": "Трассу лучше спланировать до чистовой отделки: заранее выбрать места блоков, продумать дренаж и электропитание. Это позволяет подготовить коммуникации без переделки готового интерьера.",
+        "en": "Plan pipework before final decoration: choose the unit locations and consider drainage and power supply in advance. This allows connections to be prepared without reworking the finished interior."
       }
     }
   ],
