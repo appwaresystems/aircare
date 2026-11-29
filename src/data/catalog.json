@@ -1,661 +1,406 @@
 {
-  "brand": "AirCare",
+  "brand": "olvexa.ru",
   "defaultLanguage": "ru",
   "languages": [
-    "hy",
     "ru",
     "en"
   ],
-  "currency": "AMD",
   "ui": {
-    "tag": {
-      "ru": "КОМФОРТ НАЧИНАЕТСЯ С ВОЗДУХА",
-      "hy": "ՀԱՐՄԱՐԱՎԵՏՈՒԹՅՈՒՆԸ ՍԿՍՎՈՒՄ Է ՕԴԻՑ",
-      "en": "COMFORT STARTS WITH AIR"
-    },
-    "hero": {
-      "ru": "Идеальный климат.",
-      "hy": "Կատարյալ կլիմա։",
-      "en": "Your perfect climate."
-    },
-    "heroAccent": {
-      "ru": "В вашем пространстве.",
-      "hy": "Ձեր տարածքում։",
-      "en": "In your own space."
-    },
-    "intro": {
-      "ru": "Подберём, установим и обслужим кондиционер. Вы наслаждаетесь комфортом — мы заботимся обо всём остальном.",
-      "hy": "Կընտրենք, կտեղադրենք և կսպասարկենք օդորակիչը։ Վայելեք հարմարավետությունը, իսկ մնացածը վստահեք մեզ։",
-      "en": "We select, install and maintain your air conditioner. Enjoy your comfort — we take care of everything else."
-    },
-    "catalog": {
-      "ru": "Каталог",
-      "hy": "Տեսականի",
-      "en": "Catalogue"
-    },
     "services": {
       "ru": "Услуги",
-      "hy": "Ծառայություններ",
       "en": "Services"
     },
     "steps": {
       "ru": "Этапы работы",
-      "hy": "Աշխատանքի փուլեր",
       "en": "How it works"
     },
     "contacts": {
       "ru": "Контакты",
-      "hy": "Կապ",
       "en": "Contact"
-    },
-    "cta": {
-      "ru": "Подобрать кондиционер",
-      "hy": "Ընտրել օդորակիչ",
-      "en": "Find my air conditioner"
     },
     "request": {
       "ru": "Оставить заявку",
-      "hy": "Ուղարկել հայտ",
       "en": "Get in touch"
-    },
-    "benefit1": {
-      "ru": "Подбор под ваше помещение",
-      "hy": "Ընտրություն՝ ըստ ձեր տարածքի",
-      "en": "Selected for your space"
-    },
-    "benefit2": {
-      "ru": "Аккуратный монтаж",
-      "hy": "Խնամքով տեղադրում",
-      "en": "Careful installation"
-    },
-    "benefit3": {
-      "ru": "Поддержка после установки",
-      "hy": "Աջակցություն տեղադրումից հետո",
-      "en": "Support after installation"
-    },
-    "room": {
-      "ru": "Комфорт, который вы чувствуете",
-      "hy": "Հարմարավետություն, որը զգում եք",
-      "en": "Comfort you can feel"
-    },
-    "roomSub": {
-      "ru": "Дома. На работе. Каждый день.",
-      "hy": "Տանը։ Աշխատավայրում։ Ամեն օր։",
-      "en": "At home. At work. Every day."
-    },
-    "serviceTitle": {
-      "ru": "Всё для вашего комфорта",
-      "hy": "Ամեն ինչ՝ ձեր հարմարավետության համար",
-      "en": "Everything for your comfort"
-    },
-    "serviceIntro": {
-      "ru": "От первой консультации до регулярного обслуживания — рядом на каждом этапе.",
-      "hy": "Առաջին խորհրդատվությունից մինչև պարբերական սպասարկում՝ ձեր կողքին ենք։",
-      "en": "From your first consultation to regular maintenance, we are with you at every step."
-    },
-    "from": {
-      "ru": "от",
-      "hy": "սկսած",
-      "en": "from"
-    },
-    "catalogTitle": {
-      "ru": "Найдите свой идеальный климат",
-      "hy": "Գտեք ձեր կատարյալ կլիման",
-      "en": "Find your perfect climate"
-    },
-    "catalogIntro": {
-      "ru": "Решения для небольших спален, просторных гостиных и рабочих пространств.",
-      "hy": "Լուծումներ ննջասենյակների, ընդարձակ հյուրասենյակների և աշխատավայրերի համար։",
-      "en": "Solutions for cosy bedrooms, spacious living rooms and workplaces."
-    },
-    "all": {
-      "ru": "Все модели",
-      "hy": "Բոլոր մոդելները",
-      "en": "All models"
-    },
-    "small": {
-      "ru": "До 25 м²",
-      "hy": "Մինչև 25 մ²",
-      "en": "Up to 25 m²"
-    },
-    "large": {
-      "ru": "От 26 м²",
-      "hy": "26 մ²-ից",
-      "en": "From 26 m²"
-    },
-    "details": {
-      "ru": "Подробнее",
-      "hy": "Մանրամասն",
-      "en": "View details"
-    },
-    "area": {
-      "ru": "Площадь",
-      "hy": "Մակերես",
-      "en": "Room size"
-    },
-    "noise": {
-      "ru": "Уровень шума",
-      "hy": "Աղմուկի մակարդակ",
-      "en": "Noise level"
-    },
-    "power": {
-      "ru": "Мощность охлаждения",
-      "hy": "Սառեցման հզորություն",
-      "en": "Cooling capacity"
-    },
-    "energy": {
-      "ru": "Энергоэффективность",
-      "hy": "Էներգաարդյունավետություն",
-      "en": "Energy rating"
-    },
-    "inverter": {
-      "ru": "Инвертор",
-      "hy": "Ինվերտոր",
-      "en": "Inverter"
-    },
-    "yes": {
-      "ru": "Да",
-      "hy": "Այո",
-      "en": "Yes"
-    },
-    "modes": {
-      "ru": "Режимы работы",
-      "hy": "Աշխատանքային ռեժիմներ",
-      "en": "Operating modes"
-    },
-    "advantages": {
-      "ru": "Преимущества",
-      "hy": "Առավելություններ",
-      "en": "Benefits"
-    },
-    "preorder": {
-      "ru": "Предзаказ",
-      "hy": "Նախապատվեր",
-      "en": "Request this model"
     },
     "close": {
       "ru": "Закрыть",
-      "hy": "Փակել",
       "en": "Close"
-    },
-    "demo": {
-      "ru": "Демонстрационный каталог. Характеристики и цены — примеры; наличие и итоговую стоимость уточняйте при консультации.",
-      "hy": "Ցուցադրական տեսականի։ Բնութագրերն ու գները օրինակներ են․ առկայությունն ու վերջնական արժեքը ճշտեք խորհրդատվության ժամանակ։",
-      "en": "Sample catalogue. Specifications and prices are examples; confirm availability and the final quote during consultation."
-    },
-    "stepsTitle": {
-      "ru": "От заявки до приятной прохлады",
-      "hy": "Հայտից մինչև հաճելի զովություն",
-      "en": "From first hello to fresh air"
-    },
-    "formTitle": {
-      "ru": "Комфорт начинается\nс одного разговора",
-      "hy": "Հարմարավետությունը սկսվում է\nմեկ զրույցից",
-      "en": "Comfort starts\nwith a conversation"
-    },
-    "formIntro": {
-      "ru": "Расскажите о вашем помещении. Поможем выбрать подходящее решение и рассчитаем стоимость.",
-      "hy": "Պատմեք ձեր տարածքի մասին։ Կօգնենք ընտրել հարմար լուծում և հաշվարկել արժեքը։",
-      "en": "Tell us about your space. We will help you choose the right solution and prepare a quote."
     },
     "name": {
       "ru": "Ваше имя",
-      "hy": "Ձեր անունը",
       "en": "Your name"
     },
     "phone": {
       "ru": "Телефон",
-      "hy": "Հեռախոս",
       "en": "Phone"
     },
-    "selection": {
-      "ru": "Модель или услуга",
-      "hy": "Մոդել կամ ծառայություն",
-      "en": "Model or service"
-    },
     "choose": {
-      "ru": "Нужна помощь с выбором",
-      "hy": "Ընտրության հարցում օգնություն է պետք",
-      "en": "I need help choosing"
+      "ru": "Нужна консультация",
+      "en": "I need advice"
     },
     "comment": {
       "ru": "Комментарий",
-      "hy": "Մեկնաբանություն",
       "en": "Comment"
-    },
-    "placeholder": {
-      "ru": "Площадь помещения, пожелания, удобное время звонка…",
-      "hy": "Տարածքի մակերեսը, ցանկությունները, զանգի հարմար ժամը…",
-      "en": "Room size, preferences, a good time to call…"
     },
     "send": {
       "ru": "Отправить заявку",
-      "hy": "Ուղարկել հայտը",
       "en": "Send request"
     },
     "sending": {
       "ru": "Отправка…",
-      "hy": "Ուղարկվում է…",
       "en": "Sending…"
     },
     "success": {
       "ru": "Спасибо! Заявка отправлена. Мы свяжемся с вами.",
-      "hy": "Շնորհակալություն։ Հայտն ուղարկվել է։ Մենք կկապվենք ձեզ հետ։",
       "en": "Thank you! Your request has been sent. We will contact you."
     },
     "error": {
       "ru": "Не удалось отправить заявку. Попробуйте ещё раз или напишите нам на почту.",
-      "hy": "Չհաջողվեց ուղարկել հայտը։ Կրկին փորձեք կամ գրեք մեզ էլեկտրոնային փոստով։",
       "en": "Could not send your request. Please try again or email us."
     },
     "invalid": {
       "ru": "Проверьте имя и номер телефона (7–15 цифр).",
-      "hy": "Ստուգեք անունը և հեռախոսահամարը (7–15 թվանշան)։",
       "en": "Check your name and phone number (7–15 digits)."
     },
     "privacy": {
       "ru": "Отправляя заявку, вы разрешаете связаться с вами по указанному номеру для обработки обращения.",
-      "hy": "Ուղարկելով հայտը՝ թույլատրում եք կապվել ձեզ հետ նշված համարով՝ դիմումը մշակելու համար։",
       "en": "By submitting, you allow us to contact you at this number to handle your request."
-    },
-    "footer": {
-      "ru": "Правильный климат для вашей жизни.",
-      "hy": "Ճիշտ կլիմա՝ ձեր կյանքի համար։",
-      "en": "The right climate for your life."
-    },
-    "contactNote": {
-      "ru": "Контактные данные компании необходимо заполнить перед запуском.",
-      "hy": "Գործարկումից առաջ լրացրեք ընկերության կոնտակտային տվյալները։",
-      "en": "Fill in company contact details before launch."
-    },
-    "addressLabel": {
-      "ru": "Адрес",
-      "hy": "Հասցե",
-      "en": "Address"
-    },
-    "hoursLabel": {
-      "ru": "График работы",
-      "hy": "Աշխատաժամեր",
-      "en": "Working hours"
-    },
-    "rights": {
-      "ru": "Все права защищены",
-      "hy": "Բոլոր իրավունքները պաշտպանված են",
-      "en": "All rights reserved"
     },
     "optional": {
       "ru": "необязательно",
-      "hy": "ոչ պարտադիր",
       "en": "optional"
-    },
-    "unitArea": {
-      "ru": "м²",
-      "hy": "մ²",
-      "en": "m²"
-    },
-    "unitNoise": {
-      "ru": "дБ",
-      "hy": "դԲ",
-      "en": "dB"
-    },
-    "unitPower": {
-      "ru": "кВт",
-      "hy": "կՎտ",
-      "en": "kW"
     },
     "language": {
       "ru": "Язык",
-      "hy": "Լեզու",
       "en": "Language"
     },
-    "phonePending": {
-      "ru": "Телефон уточняется",
-      "hy": "Հեռախոսահամարը ճշտվում է",
-      "en": "Phone to be confirmed"
+    "tag": {
+      "ru": "СЕРВИС КОНДИЦИОНЕРОВ",
+      "en": "AIR CONDITIONING SERVICES"
+    },
+    "region": {
+      "ru": "Москва и Подмосковье",
+      "en": "Moscow & Moscow Region"
+    },
+    "hero": {
+      "ru": "Воздух, о котором",
+      "en": "Air you don’t"
+    },
+    "heroAccent": {
+      "ru": "не нужно думать.",
+      "en": "have to think about."
+    },
+    "intro": {
+      "ru": "Установка, ремонт и забота о вашем кондиционере. Поможем с выбором техники, вернём прохладу и подготовим систему к новому сезону.",
+      "en": "Installation, repairs and care for your air conditioner. We help you choose a unit, restore your comfort and prepare your system for the next season."
+    },
+    "cta": {
+      "ru": "Обсудить задачу",
+      "en": "Discuss your needs"
+    },
+    "explore": {
+      "ru": "Наши услуги",
+      "en": "Explore our services"
+    },
+    "heroNote": {
+      "ru": "Для квартир, домов и рабочих пространств",
+      "en": "For apartments, houses and workplaces"
+    },
+    "imageAlt": {
+      "ru": "Светлый интерьер гостиной",
+      "en": "A light-filled living room"
+    },
+    "imageLabel": {
+      "ru": "Комфорт — в деталях",
+      "en": "Comfort is in the details"
+    },
+    "serviceTitle": {
+      "ru": "Одна команда.\nВсе вопросы с климатом.",
+      "en": "One team.\nEvery aspect of your climate."
+    },
+    "serviceIntro": {
+      "ru": "От консультации перед покупкой до обслуживания уже установленной системы. Выберите задачу — остальное обсудим вместе.",
+      "en": "From advice before you buy to looking after your existing system. Choose a service and we’ll discuss the details together."
+    },
+    "serviceAction": {
+      "ru": "Оставить заявку",
+      "en": "Request a service"
+    },
+    "quote": {
+      "ru": "Стоимость после консультации",
+      "en": "Quoted after consultation"
+    },
+    "approach": {
+      "ru": "Наш подход",
+      "en": "Our approach"
+    },
+    "approachTitle": {
+      "ru": "Сначала разбираемся.\nПотом предлагаем решение.",
+      "en": "Understand first.\nThen find the right solution."
+    },
+    "approachText": {
+      "ru": "Кондиционер должен подходить вашему пространству и образу жизни. Обсуждаем задачу, объясняем варианты и согласовываем объём работ до начала.",
+      "en": "Your air conditioner should suit your space and lifestyle. We discuss your needs, explain the options and agree on the scope before starting."
+    },
+    "benefit1": {
+      "ru": "Помощь с выбором",
+      "en": "Advice on choosing a unit"
+    },
+    "benefit1Text": {
+      "ru": "Специалист подскажет, на что обратить внимание при покупке: мощность, шум, особенности помещения и монтажа.",
+      "en": "A specialist explains what matters when buying: capacity, noise, your room and installation requirements."
+    },
+    "benefit2": {
+      "ru": "Понятный объём работ",
+      "en": "A clear scope of work"
+    },
+    "benefit2Text": {
+      "ru": "Обсуждаем необходимые работы и стоимость после уточнения деталей. Без покупки техники через сайт.",
+      "en": "We discuss the work and quote once the details are clear. Equipment is not sold through this website."
+    },
+    "benefit3": {
+      "ru": "Забота после установки",
+      "en": "Care after installation"
+    },
+    "benefit3Text": {
+      "ru": "Объясним, как пользоваться системой и когда ей понадобится чистка или обслуживание.",
+      "en": "We explain how to use your system and when it needs cleaning or maintenance."
+    },
+    "stepsTitle": {
+      "ru": "От первого обращения\nдо комфортного воздуха.",
+      "en": "From your first enquiry\nto comfortable air."
+    },
+    "coverage": {
+      "ru": "География работы",
+      "en": "Where we work"
+    },
+    "coverageTitle": {
+      "ru": "Рядом с вами.\nВ Москве и за городом.",
+      "en": "Here for you.\nIn Moscow and beyond."
+    },
+    "coverageText": {
+      "ru": "Работаем в Москве и Московской области. Укажите район или населённый пункт в заявке — согласуем возможность, время и условия выезда.",
+      "en": "We serve Moscow and the Moscow Region. Include your district or town in your request so we can confirm availability, timing and travel arrangements."
+    },
+    "coverageNote": {
+      "ru": "Выезд согласовывается индивидуально",
+      "en": "Visits are arranged individually"
+    },
+    "faq": {
+      "ru": "Вопросы и ответы",
+      "en": "Questions & answers"
+    },
+    "faqTitle": {
+      "ru": "Что важно знать",
+      "en": "Good to know"
+    },
+    "formTitle": {
+      "ru": "Расскажите,\nчем мы можем помочь.",
+      "en": "Tell us\nhow we can help."
+    },
+    "formIntro": {
+      "ru": "Не охлаждает, пора почистить или нужна новая система? Оставьте заявку — обсудим вашу задачу.",
+      "en": "Not cooling, time for a clean, or planning a new system? Send us a request and we’ll discuss what you need."
+    },
+    "selection": {
+      "ru": "Какая услуга нужна?",
+      "en": "Which service do you need?"
+    },
+    "placeholder": {
+      "ru": "Что случилось, район или город, модель кондиционера, удобное время звонка…",
+      "en": "What happened, district or town, air conditioner model, a good time to call…"
+    },
+    "phonePlaceholder": {
+      "ru": "+7 (___) ___-__-__",
+      "en": "+7 (___) ___-__-__"
+    },
+    "footer": {
+      "ru": "Сервис для вашего климата.",
+      "en": "Care for your indoor climate."
+    },
+    "rights": {
+      "ru": "Все права защищены",
+      "en": "All rights reserved"
+    },
+    "emailLabel": {
+      "ru": "Напишите нам",
+      "en": "Email us"
+    },
+    "contactNote": {
+      "ru": "Заявки на сайте принимаются круглосуточно. Время выезда согласуем с вами.",
+      "en": "You can submit a request at any time. We will arrange a visit with you."
+    },
+    "navLabel": {
+      "ru": "Навигация",
+      "en": "Navigation"
+    },
+    "menu": {
+      "ru": "Открыть меню",
+      "en": "Open menu"
+    },
+    "skip": {
+      "ru": "Перейти к содержимому",
+      "en": "Skip to content"
+    },
+    "priceNote": {
+      "ru": "Стоимость зависит от состояния оборудования, сложности работ и условий доступа. Итоговую сумму согласуем до начала работ.",
+      "en": "Pricing depends on equipment condition, the work required and access. The final quote is agreed before work begins."
     }
   },
   "services": [
     {
+      "id": "consult",
+      "icon": "MessageCircle",
+      "title": {
+        "ru": "Консультация и помощь с покупкой",
+        "en": "Advice & help choosing equipment"
+      },
+      "description": {
+        "ru": "Поможем подобрать кондиционер под площадь, бюджет и ваши пожелания. Специалист объяснит различия моделей и подскажет, что учесть при покупке.",
+        "en": "We help you choose an air conditioner for your room, budget and preferences. A specialist explains model differences and what to check before buying."
+      }
+    },
+    {
       "id": "install",
+      "icon": "Wrench",
       "title": {
-        "ru": "Стандартный монтаж",
-        "hy": "Ստանդարտ տեղադրում",
-        "en": "Standard installation"
+        "ru": "Установка кондиционера",
+        "en": "Air conditioner installation"
       },
       "description": {
-        "ru": "Установка внутреннего и наружного блоков, подключение и проверка системы.",
-        "hy": "Ներքին և արտաքին բլոկների տեղադրում, միացում և համակարգի ստուգում։",
-        "en": "Indoor and outdoor unit installation, connection and system testing."
-      },
-      "price": 30000,
-      "icon": "Wrench"
-    },
-    {
-      "id": "routing",
-      "title": {
-        "ru": "Трасса на этапе ремонта",
-        "hy": "Խողովակաշար վերանորոգման փուլում",
-        "en": "Pre-renovation pipework"
-      },
-      "description": {
-        "ru": "Заранее проложим коммуникации, чтобы сохранить чистоту вашего интерьера.",
-        "hy": "Նախապես կանցկացնենք հաղորդակցությունները՝ ինտերիերը պահպանելու համար։",
-        "en": "Concealed pipework planned early to keep your finished interior clean."
-      },
-      "price": 15000,
-      "icon": "Route"
-    },
-    {
-      "id": "clean",
-      "title": {
-        "ru": "Сервис и чистка",
-        "hy": "Սպասարկում և մաքրում",
-        "en": "Service & cleaning"
-      },
-      "description": {
-        "ru": "Очистка фильтров и теплообменников для свежего воздуха и стабильной работы.",
-        "hy": "Ֆիլտրերի և ջերմափոխանակիչների մաքրում՝ թարմ օդի և կայուն աշխատանքի համար։",
-        "en": "Filter and heat exchanger cleaning for fresh air and reliable performance."
-      },
-      "price": 10000,
-      "icon": "Sparkles"
+        "ru": "Обсудим расположение блоков и трассы, выполним монтаж, подключение и проверку работы системы.",
+        "en": "We plan unit placement and pipework, then install, connect and test the system."
+      }
     },
     {
       "id": "repair",
+      "icon": "Settings",
       "title": {
         "ru": "Диагностика и ремонт",
-        "hy": "Ախտորոշում և վերանորոգում",
-        "en": "Diagnostics & repair"
+        "en": "Diagnostics & repairs"
       },
       "description": {
-        "ru": "Найдём причину неисправности и согласуем стоимость ремонта до начала работ.",
-        "hy": "Կգտնենք անսարքության պատճառը և նախապես կհամաձայնեցնենք արժեքը։",
-        "en": "We find the fault and agree on repair costs before starting work."
-      },
-      "price": 5000,
-      "icon": "Settings"
-    }
-  ],
-  "models": [
-    {
-      "id": "model-0",
-      "brand": "Midea",
-      "model": "Breezeless E",
-      "area": 25,
-      "noise": 20,
-      "power": 2.6,
-      "price": 189000,
-      "energy": "A++",
-      "inverter": true,
-      "image": "/conditioner.svg",
-      "description": {
-        "ru": "Пример инверторной сплит-системы для комфортного климата круглый год. Параметры необходимо сверить с паспортом конкретной комплектации.",
-        "hy": "Ինվերտորային սպլիտ համակարգի օրինակ՝ տարվա ընթացքում հարմարավետ կլիմայի համար։ Տվյալները պետք է ստուգել կոնկրետ մոդելի անձնագրով։",
-        "en": "An example inverter split system for year-round comfort. Check specifications against the exact model documentation."
-      },
-      "advantages": {
-        "ru": [
-          "Плавное поддержание температуры",
-          "Регулировка воздушного потока",
-          "Таймер включения и выключения"
-        ],
-        "hy": [
-          "Ջերմաստիճանի կայուն պահպանում",
-          "Օդի հոսքի կարգավորում",
-          "Միացման և անջատման ժամաչափ"
-        ],
-        "en": [
-          "Steady temperature control",
-          "Adjustable airflow",
-          "On/off timer"
-        ]
-      },
-      "modes": {
-        "ru": [
-          "Охлаждение",
-          "Обогрев",
-          "Осушение",
-          "Вентиляция"
-        ],
-        "hy": [
-          "Սառեցում",
-          "Ջեռուցում",
-          "Չորացում",
-          "Օդափոխություն"
-        ],
-        "en": [
-          "Cooling",
-          "Heating",
-          "Drying",
-          "Fan"
-        ]
+        "ru": "Не охлаждает, шумит или протекает? Найдём причину неисправности и предложим подходящий способ ремонта.",
+        "en": "Not cooling, making noise or leaking? We identify the fault and recommend a suitable repair."
       }
     },
     {
-      "id": "model-1",
-      "brand": "Gree",
-      "model": "Pular Inverter",
-      "area": 35,
-      "noise": 24,
-      "power": 3.5,
-      "price": 215000,
-      "energy": "A++",
-      "inverter": true,
-      "image": "/conditioner.svg",
+      "id": "clean",
+      "icon": "Sparkles",
+      "title": {
+        "ru": "Чистка и обслуживание",
+        "en": "Cleaning & maintenance"
+      },
       "description": {
-        "ru": "Пример инверторной сплит-системы для комфортного климата круглый год. Параметры необходимо сверить с паспортом конкретной комплектации.",
-        "hy": "Ինվերտորային սպլիտ համակարգի օրինակ՝ տարվա ընթացքում հարմարավետ կլիմայի համար։ Տվյալները պետք է ստուգել կոնկրետ մոդելի անձնագրով։",
-        "en": "An example inverter split system for year-round comfort. Check specifications against the exact model documentation."
-      },
-      "advantages": {
-        "ru": [
-          "Плавное поддержание температуры",
-          "Регулировка воздушного потока",
-          "Таймер включения и выключения"
-        ],
-        "hy": [
-          "Ջերմաստիճանի կայուն պահպանում",
-          "Օդի հոսքի կարգավորում",
-          "Միացման և անջատման ժամաչափ"
-        ],
-        "en": [
-          "Steady temperature control",
-          "Adjustable airflow",
-          "On/off timer"
-        ]
-      },
-      "modes": {
-        "ru": [
-          "Охлаждение",
-          "Обогрев",
-          "Осушение",
-          "Вентиляция"
-        ],
-        "hy": [
-          "Սառեցում",
-          "Ջեռուցում",
-          "Չորացում",
-          "Օդափոխություն"
-        ],
-        "en": [
-          "Cooling",
-          "Heating",
-          "Drying",
-          "Fan"
-        ]
+        "ru": "Очистим фильтры и теплообменники, проверим дренаж и подготовим кондиционер к сезону.",
+        "en": "We clean filters and heat exchangers, check drainage and prepare your air conditioner for the season."
       }
     },
     {
-      "id": "model-2",
-      "brand": "Haier",
-      "model": "Flexis",
-      "area": 35,
-      "noise": 17,
-      "power": 3.5,
-      "price": 265000,
-      "energy": "A++",
-      "inverter": true,
-      "image": "/conditioner.svg",
+      "id": "replace",
+      "icon": "RefreshCw",
+      "title": {
+        "ru": "Замена и демонтаж",
+        "en": "Replacement & removal"
+      },
       "description": {
-        "ru": "Пример инверторной сплит-системы для комфортного климата круглый год. Параметры необходимо сверить с паспортом конкретной комплектации.",
-        "hy": "Ինվերտորային սպլիտ համակարգի օրինակ՝ տարվա ընթացքում հարմարավետ կլիմայի համար։ Տվյալները պետք է ստուգել կոնկրետ մոդելի անձնագրով։",
-        "en": "An example inverter split system for year-round comfort. Check specifications against the exact model documentation."
-      },
-      "advantages": {
-        "ru": [
-          "Плавное поддержание температуры",
-          "Регулировка воздушного потока",
-          "Таймер включения и выключения"
-        ],
-        "hy": [
-          "Ջերմաստիճանի կայուն պահպանում",
-          "Օդի հոսքի կարգավորում",
-          "Միացման և անջատման ժամաչափ"
-        ],
-        "en": [
-          "Steady temperature control",
-          "Adjustable airflow",
-          "On/off timer"
-        ]
-      },
-      "modes": {
-        "ru": [
-          "Охлаждение",
-          "Обогрев",
-          "Осушение",
-          "Вентиляция"
-        ],
-        "hy": [
-          "Սառեցում",
-          "Ջեռուցում",
-          "Չորացում",
-          "Օդափոխություն"
-        ],
-        "en": [
-          "Cooling",
-          "Heating",
-          "Drying",
-          "Fan"
-        ]
+        "ru": "Поможем заменить старый кондиционер, обсудим демонтаж и возможность использования существующей трассы.",
+        "en": "We help replace an old air conditioner, plan its removal and assess whether existing pipework can be reused."
       }
     },
     {
-      "id": "model-3",
-      "brand": "Hisense",
-      "model": "Energy Pro",
-      "area": 50,
-      "noise": 24,
-      "power": 5.0,
-      "price": 295000,
-      "energy": "A++",
-      "inverter": true,
-      "image": "/conditioner.svg",
+      "id": "routing",
+      "icon": "Route",
+      "title": {
+        "ru": "Трасса на этапе ремонта",
+        "en": "Pipework during renovation"
+      },
       "description": {
-        "ru": "Пример инверторной сплит-системы для комфортного климата круглый год. Параметры необходимо сверить с паспортом конкретной комплектации.",
-        "hy": "Ինվերտորային սպլիտ համակարգի օրինակ՝ տարվա ընթացքում հարմարավետ կլիմայի համար։ Տվյալները պետք է ստուգել կոնկրետ մոդելի անձնագրով։",
-        "en": "An example inverter split system for year-round comfort. Check specifications against the exact model documentation."
-      },
-      "advantages": {
-        "ru": [
-          "Плавное поддержание температуры",
-          "Регулировка воздушного потока",
-          "Таймер включения и выключения"
-        ],
-        "hy": [
-          "Ջերմաստիճանի կայուն պահպանում",
-          "Օդի հոսքի կարգավորում",
-          "Միացման և անջատման ժամաչափ"
-        ],
-        "en": [
-          "Steady temperature control",
-          "Adjustable airflow",
-          "On/off timer"
-        ]
-      },
-      "modes": {
-        "ru": [
-          "Охлаждение",
-          "Обогрев",
-          "Осушение",
-          "Вентиляция"
-        ],
-        "hy": [
-          "Սառեցում",
-          "Ջեռուցում",
-          "Չորացում",
-          "Օդափոխություն"
-        ],
-        "en": [
-          "Cooling",
-          "Heating",
-          "Drying",
-          "Fan"
-        ]
+        "ru": "Спланируем и проложим коммуникации до чистовой отделки, чтобы установка вписалась в интерьер.",
+        "en": "We plan and install pipework before finishing work so the system fits your interior."
       }
     }
   ],
   "steps": [
     {
       "title": {
-        "ru": "Знакомимся с вашей задачей",
-        "hy": "Ծանոթանում ենք ձեր խնդրին",
-        "en": "We listen to your needs"
+        "ru": "Рассказываете о задаче",
+        "en": "Tell us what you need"
       },
       "description": {
-        "ru": "Оставьте заявку — обсудим помещение и ваши пожелания.",
-        "hy": "Ուղարկեք հայտը․ կքննարկենք տարածքն ու ցանկությունները։",
-        "en": "Send a request and tell us about your space and preferences."
+        "ru": "Оставьте имя, телефон и короткое описание. Укажите район Москвы или город в области.",
+        "en": "Leave your name, phone number and a short description, including your district or town."
       }
     },
     {
       "title": {
-        "ru": "Подбираем решение",
-        "hy": "Ընտրում ենք լուծումը",
-        "en": "We find the right solution"
+        "ru": "Обсуждаем решение",
+        "en": "Agree on a solution"
       },
       "description": {
-        "ru": "Предложим модели и согласуем прозрачную смету.",
-        "hy": "Կառաջարկենք մոդելներ և կհամաձայնեցնենք նախահաշիվը։",
-        "en": "We recommend models and agree on a clear quote."
+        "ru": "Уточняем детали, предлагаем варианты и согласуем условия выезда и работ.",
+        "en": "We clarify details, discuss options and agree on the visit and scope of work."
       }
     },
     {
       "title": {
-        "ru": "Устанавливаем и проверяем",
-        "hy": "Տեղադրում և ստուգում ենք",
-        "en": "We install and test"
+        "ru": "Выполняем и проверяем",
+        "en": "Complete and check the work"
       },
       "description": {
-        "ru": "Выполним монтаж, проверим работу и объясним управление.",
-        "hy": "Կտեղադրենք, կստուգենք և կբացատրենք կառավարումը։",
-        "en": "We install, test and show you how to use your system."
+        "ru": "Проводим согласованные работы, проверяем систему и даём рекомендации по уходу.",
+        "en": "We carry out the agreed work, test the system and explain how to care for it."
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "ru": "Можно купить кондиционер на сайте?",
+        "en": "Can I buy an air conditioner on this website?"
+      },
+      "answer": {
+        "ru": "Нет, сайт предназначен для заявок на услуги. Наш специалист поможет определиться с моделью и проконсультирует перед самостоятельной покупкой.",
+        "en": "No. This website accepts service requests. Our specialist can help you choose a model and advise you before you buy it separately."
       }
     },
     {
-      "title": {
-        "ru": "Остаёмся на связи",
-        "hy": "Մնում ենք կապի մեջ",
-        "en": "We stay in touch"
+      "question": {
+        "ru": "Выезжаете в Московскую область?",
+        "en": "Do you travel outside Moscow?"
       },
-      "description": {
-        "ru": "Поможем с эксплуатацией и плановым обслуживанием.",
-        "hy": "Կօգնենք շահագործման և պլանային սպասարկման հարցերում։",
-        "en": "We help with everyday use and scheduled maintenance."
+      "answer": {
+        "ru": "Да, работаем в Москве и Подмосковье. Укажите населённый пункт: возможность, срок и стоимость выезда согласуем при обращении.",
+        "en": "Yes, we serve Moscow and the Moscow Region. Tell us your town so we can confirm visit availability, timing and travel costs."
+      }
+    },
+    {
+      "question": {
+        "ru": "Сколько будет стоить ремонт или установка?",
+        "en": "How much does a repair or installation cost?"
+      },
+      "answer": {
+        "ru": "Стоимость зависит от модели, характера задачи и доступа к оборудованию. Для ремонта может потребоваться диагностика. Объём работ и стоимость согласуем заранее.",
+        "en": "The cost depends on the model, the task and access to the equipment. Repairs may require diagnostics. We agree on the scope and cost in advance."
+      }
+    },
+    {
+      "question": {
+        "ru": "Нужно ли знать модель кондиционера?",
+        "en": "Do I need to know the model?"
+      },
+      "answer": {
+        "ru": "Это поможет, но не обязательно. Опишите проблему в заявке. Если потребуется, специалист попросит уточнить маркировку или подготовить фото.",
+        "en": "It helps, but it is not essential. Describe the issue in your request. If needed, the specialist will ask for the model label or a photo."
       }
     }
   ],
   "contacts": {
     "phone": "",
     "email": "appwaresystemsco@gmail.com",
-    "address": {
-      "ru": "Ереван · адрес уточняется",
-      "hy": "Երևան · հասցեն ճշտվում է",
-      "en": "Yerevan · address to be confirmed"
-    },
-    "hours": {
-      "ru": "График уточняется",
-      "hy": "Ժամերը ճշտվում են",
-      "en": "Hours to be confirmed"
+    "region": {
+      "ru": "Москва и Подмосковье",
+      "en": "Moscow & Moscow Region"
     }
   }
 }
